@@ -1,0 +1,27 @@
+- Initial Reflection -
+Guidelines: Before you start coding, create a reflection.txt file
+and give your first thoughts and approach.
+Here, you can explain how you plan to tackle the project,
+discuss your initial understanding of the game's rules
+and how they might translate into code, your Worries
+and any aspects of the project you find challenging or are unsure about.
+
+Action points
+1. Create a class called Ayoayo
+2. 
+
+**********************************************************************************************
+**********************************************************************************************
+
+- Final Reflection -
+
+Guidelines: After completing your project (before your final push),
+revisit the reflection.txt file and add your final Thoughts
+that include a reflection on how your initial approach worked out,
+any significant changes you made to your plan and why.
+Also, describe the challenges and obstacles you encountered
+during development and how you overcame them.
+Lastly, highlight your key take-ways on what you learned
+from this project.
+
+Official:
